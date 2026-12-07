@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-07",
+  "hardware_id": "r9700-2gpu-epyc7452",
+  "engine": {
+    "name": "Radiance",
+    "version": "2.6.0",
+    "revision": "63965a4e2c14",
+    "image": "stilldeadcode/radiance@sha256:faa9d6fdc7cccf7dd180270893461c48e81061db1df3e2df60a49045daaf8f6a",
+    "launch": "amd64 image root filesystem, native Linux, NUMA interleave"
+  },
+  "weights": {
+    "repo": "StillDeadcode/qwen4-35b-a3b-iqr-v4",
+    "revision": "0eb178de4c0a6861f9889d183778761b321fdac6",
+    "file": "qwen4-35b-a3b-iq4r-v4-df2.rad",
+    "size": 43512446976,
+    "sha256": "22a77600f3848e6697bef8ca68754bc30a5f8e51a539c4a38ae07a61c35d2c43"
+  },
+  "serving": {
+    "model_id": "qwen4-iq4",
+    "tp": 2,
+    "tp_wire": "exact",
+    "p2p": true,
+    "peer_access_observed": true,
+    "placement": "all_vram",
+    "ngram_placement": "ram",
+    "max_model_len": 262144,
+    "max_num_seqs": 8,
+    "kv_cache_dtype": "i8",
+    "reported_kv_pool_tokens": 2097264,
+    "prefill_room_gate": true,
+    "num_speculative_tokens": 3,
+    "draft_window": "fixed",
+    "draft_coupling": "off",
+    "max_num_batched_tokens": 2048,
+    "checkpoint_slots": 32,
+    "gpu_headroom_mib": 256,
+    "host_headroom_mib": 32768,
+    "server_write_timeout_s": 900
+  },
+  "generation_method": {
+    "actual_api_prompt_tokens": [
+      123,
+      16408,
+      260120
+    ],
+    "client_concurrency": [
+      1,
+      8
+    ],
+    "output_budget_tokens": 1024,
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "prefix_cache_hits": 0
+  }
+}

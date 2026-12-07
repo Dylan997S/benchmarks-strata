@@ -1,0 +1,23 @@
+server:
+  host: 127.0.0.1
+  port: 18986
+  write-timeout: 900
+memory:
+  gpu-headroom-mib: 256
+  host-headroom-mib: 32768
+models:
+  qwen4-iq4:
+    model: /absolute/path/to/qwen4-35b-a3b-iq4r-v4-df2.rad
+    tp: 2
+    tp-wire: exact
+    p2p: on
+    placement: all_vram
+    ngram-placement: ram
+    max-model-len: 262144
+    max-num-seqs: 8
+    kv-cache-dtype: i8
+    prefill-room-gate: on
+    num-speculative-tokens: 3
+    draft-coupling: off
+    max-num-batched-tokens: 2048
+    checkpoint-slots: 32

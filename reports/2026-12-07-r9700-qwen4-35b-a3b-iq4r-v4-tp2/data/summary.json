@@ -1,0 +1,147 @@
+{
+  "generation": [
+    {
+      "target": 0,
+      "clients": 1,
+      "inputs": [
+        123
+      ],
+      "success": 2,
+      "total": 2,
+      "max_output_reached": 2,
+      "completion_tok_p50": 1024.0,
+      "ttft_p50_s": 0.04901103593874723,
+      "ttft_max_s": 0.06873721396550536,
+      "decode_p50_tok_s": 237.83686842900437,
+      "engine_prefill_p50_tok_s": 4343.636831386348,
+      "end_to_end_tok_s": 235.22415480528946,
+      "wall_s": 4.355755594559014,
+      "kv_capacity": 2097264,
+      "kv_used_peak": 1088,
+      "running_peak": 1,
+      "queue_peak": 0,
+      "preemptions": 0
+    },
+    {
+      "target": 0,
+      "clients": 8,
+      "inputs": [
+        123
+      ],
+      "success": 16,
+      "total": 16,
+      "max_output_reached": 16,
+      "completion_tok_p50": 1024.0,
+      "ttft_p50_s": 0.09904816607013345,
+      "ttft_max_s": 0.10050133615732193,
+      "decode_p50_tok_s": 122.85311111049575,
+      "engine_prefill_p50_tok_s": 1785.6826534867012,
+      "end_to_end_tok_s": 954.4511944693568,
+      "wall_s": 8.583219690364785,
+      "kv_capacity": 2097264,
+      "kv_used_peak": 8740,
+      "running_peak": 8,
+      "queue_peak": 0,
+      "preemptions": 0
+    },
+    {
+      "target": 16384,
+      "clients": 1,
+      "inputs": [
+        16408
+      ],
+      "success": 1,
+      "total": 1,
+      "max_output_reached": 1,
+      "completion_tok_p50": 1024,
+      "ttft_p50_s": 1.2554937850218266,
+      "ttft_max_s": 1.2554937850218266,
+      "decode_p50_tok_s": 226.66029320180644,
+      "engine_prefill_p50_tok_s": 13128.564616728305,
+      "end_to_end_tok_s": 177.33221721825834,
+      "wall_s": 5.774472434073687,
+      "kv_capacity": 2097264,
+      "kv_used_peak": 17028,
+      "running_peak": 1,
+      "queue_peak": 0,
+      "preemptions": 0
+    },
+    {
+      "target": 16384,
+      "clients": 8,
+      "inputs": [
+        16408
+      ],
+      "success": 8,
+      "total": 8,
+      "max_output_reached": 8,
+      "completion_tok_p50": 1024.0,
+      "ttft_p50_s": 11.926177535089664,
+      "ttft_max_s": 12.226342469919473,
+      "decode_p50_tok_s": 122.79639075142143,
+      "engine_prefill_p50_tok_s": 1377.2417590788405,
+      "end_to_end_tok_s": 397.4951494376351,
+      "wall_s": 20.609056517016143,
+      "kv_capacity": 2097264,
+      "kv_used_peak": 152816,
+      "running_peak": 8,
+      "queue_peak": 0,
+      "preemptions": 0
+    },
+    {
+      "target": 260096,
+      "clients": 1,
+      "inputs": [
+        260120
+      ],
+      "success": 1,
+      "total": 1,
+      "max_output_reached": 1,
+      "completion_tok_p50": 1024,
+      "ttft_p50_s": 21.564169286983088,
+      "ttft_max_s": 21.564169286983088,
+      "decode_p50_tok_s": 221.60836809762034,
+      "engine_prefill_p50_tok_s": 12102.751265403736,
+      "end_to_end_tok_s": 38.996892444038835,
+      "wall_s": 26.258502558106557,
+      "kv_capacity": 2097264,
+      "kv_used_peak": 408268,
+      "running_peak": 1,
+      "queue_peak": 0,
+      "preemptions": 0
+    },
+    {
+      "target": 260096,
+      "clients": 8,
+      "inputs": [
+        260120
+      ],
+      "success": 8,
+      "total": 8,
+      "max_output_reached": 8,
+      "completion_tok_p50": 1024.0,
+      "ttft_p50_s": 175.52708598040044,
+      "ttft_max_s": 175.92430207389407,
+      "decode_p50_tok_s": 99.6736852812237,
+      "engine_prefill_p50_tok_s": 1482.6323456782477,
+      "end_to_end_tok_s": 43.957297492343855,
+      "wall_s": 186.36268531810492,
+      "kv_capacity": 2097264,
+      "kv_used_peak": 2087316,
+      "running_peak": 8,
+      "queue_peak": 0,
+      "preemptions": 0
+    }
+  ],
+  "retrieval": {
+    "http": 200,
+    "success": true,
+    "records_found": 4,
+    "records_expected": 4,
+    "prompt_tokens": 260121,
+    "completion_tokens": 45,
+    "cached_tokens": 0,
+    "ttft_s": 21.79559
+  },
+  "tp1_matched_prompts": 19
+}

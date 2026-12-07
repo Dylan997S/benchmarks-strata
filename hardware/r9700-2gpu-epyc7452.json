@@ -1,0 +1,15 @@
+{
+  "hardware_id": "r9700-2gpu-epyc7452",
+  "recorded_date": "2026-12-07",
+  "gpu_model": "AMD Radeon AI PRO R9700",
+  "gpu_count": 2,
+  "gpu_memory_gb_each": 32,
+  "cpu": "AMD EPYC 7452, 32 cores / 64 threads",
+  "host_ram_gib_approx": 252,
+  "numa_domains": 4,
+  "pcie_topology": "Gen5 x16 at GPU endpoints; Gen4 x16 upstream host path; peer access confirmed by Radiance",
+  "configured_power_cap_w_per_gpu": 300,
+  "notes": [
+    "GPU count refers to the two devices used by the published TP2 run."
+  ]
+}
