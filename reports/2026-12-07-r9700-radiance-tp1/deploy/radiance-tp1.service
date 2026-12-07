@@ -1,0 +1,15 @@
+[Unit]
+Description=Radiance on one AMD Radeon AI PRO R9700
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.config/radiance-tp1
+EnvironmentFile=%h/.config/radiance-tp1/runtime.env
+ExecStart=%h/.config/radiance-tp1/serve.sh
+Restart=on-failure
+RestartPreventExitStatus=75
+RestartSec=20
+TimeoutStopSec=60
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-07",
+  "hardware_id": "r9700-1gpu-epyc7452",
+  "gpu_count_used_by_each_test": 1,
+  "configured_power_cap_w": 300,
+  "linux_kernel": "6.17.0-42-generic",
+  "engine": {
+    "name": "Radiance",
+    "version": "2.6.0",
+    "revision": "63965a4e2c14",
+    "image": "stilldeadcode/radiance@sha256:faa9d6fdc7cccf7dd180270893461c48e81061db1df3e2df60a49045daaf8f6a",
+    "launch": "amd64 image root filesystem, native Linux user service, NUMA interleave"
+  },
+  "weights": {
+    "repo": "StillDeadcode/qwen4-35b-a3b-iqr-v4",
+    "revision": "0eb178de4c0a6861f9889d183778761b321fdac6",
+    "file": "qwen4-35b-a3b-iq4r-v4-df2.rad",
+    "bytes": 43512446976,
+    "sha256": "22a77600f3848e6697bef8ca68754bc30a5f8e51a539c4a38ae07a61c35d2c43",
+    "quantization": "IQ4R-V4 with MXFP4 DFlash2 drafter"
+  },
+  "production": {
+    "api_model_ids": ["flash-next", "qwen4-35b-a3b"],
+    "tp": 1,
+    "weight_placement": "all_vram",
+    "ngram_placement": "ram",
+    "kv_cache_dtype": "i8",
+    "max_model_len": 262144,
+    "max_num_seqs": 8,
+    "reported_kv_pool_tokens": 919740,
+    "gpu_headroom_mib": 512,
+    "host_headroom_mib": 32768,
+    "prefill_room_gate": true,
+    "max_num_batched_tokens": 2048,
+    "checkpoint_slots": 32,
+    "draft_window": "fixed",
+    "num_speculative_tokens": 3,
+    "draft_coupling": "off",
+    "reasoning_effort_map": {"low": "none", "medium": "low", "high": "xhigh"},
+    "thinking_token_budget": 2048,
+    "server_write_timeout_s": 900
+  },
+  "diagnosis_profiles": {
+    "fixed3": {"draft_window": "fixed", "num_speculative_tokens": 3},
+    "fixed7": {"draft_window": "fixed", "num_speculative_tokens": 7},
+    "adaptive7": {"draft_window": "adaptive", "num_speculative_tokens": 7}
+  },
+  "betterbench": {
+    "version": "0.6.1",
+    "revision": "f72bb90",
+    "corpus": "v1.0",
+    "measured_per_category": 5,
+    "warmup_per_category": 1,
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": 42
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "hardware_id": "r9700-1gpu-epyc7452",
+  "recorded_date": "2026-12-07",
+  "gpu_model": "AMD Radeon AI PRO R9700",
+  "gpu_count": 1,
+  "gpu_memory_gb_each": 32,
+  "cpu": "AMD EPYC 7452, 32 cores / 64 threads",
+  "host_ram_gib_approx": 252,
+  "numa_domains": 4,
+  "pcie_topology": "GPU endpoint Gen5 x16, upstream host path Gen4 x16",
+  "configured_power_cap_w_per_gpu": 300,
+  "notes": [
+    "GPU count refers to the active device in each published run.",
+    "Power cap is driver-reported. Test workloads and placement are recorded with each experiment."
+  ]
+}

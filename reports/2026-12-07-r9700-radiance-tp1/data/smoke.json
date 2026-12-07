@@ -1,0 +1,30 @@
+{
+  "reasoning": [
+    {
+      "effort": "low",
+      "http": 200,
+      "has_body": true,
+      "has_reasoning": false,
+      "reasoning_tokens": 0
+    },
+    {
+      "effort": "medium",
+      "http": 200,
+      "has_body": true,
+      "has_reasoning": true,
+      "reasoning_tokens": 416
+    },
+    {
+      "effort": "high",
+      "http": 200,
+      "has_body": true,
+      "has_reasoning": true,
+      "reasoning_tokens": 414
+    }
+  ],
+  "tool_roundtrip": {
+    "http": 200,
+    "arguments_valid": true,
+    "reply_correct": true
+  }
+}
